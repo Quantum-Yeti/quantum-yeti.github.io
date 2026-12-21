@@ -3,92 +3,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Quantum Yeti | Software Engineer</title>
+    <meta name="description" content="Software engineer building practical applications, developer tools, and data-driven solutions.">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>Quantum Yeti</h1>
-    <p>Software Engineer | Penn State University</p>
+<header class="navbar">
+    <a href="#" class="logo">Quantum Yeti<span>.</span></a>
 
     <nav>
-        <a href="#projects">Projects</a> |
-        <a href="#about">About</a> |
-        <a href="https://github.com/quantum-yeti">GitHub</a> |
-        <a href="https://linkedin.com/in/jnkeenan1">LinkedIn</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/quantum-yeti">GitHub</a>
     </nav>
 </header>
 
 <main>
+    <section class="hero">
+        <p class="eyebrow">SOFTWARE ENGINEER</p>
 
-    <section>
-        <h2>Software Engineer</h2>
-        <p>
-            Software Engineer with an M.S. in Software Engineering from
-            Penn State University. Experience developing applications,
-            internal tools, backend systems, and data-driven software.
+        <h1>Building software<br>that <span>solves real problems.</span></h1>
+
+        <p class="intro">
+            I develop applications, tools, and systems focused on
+            practical solutions, thoughtful engineering, and useful results.
         </p>
+
+        <div class="hero-links">
+            <a href="#projects" class="button primary">Explore Projects</a>
+            <a href="https://linkedin.com/in/jnkeenan1" class="button secondary">Connect on LinkedIn</a>
+        </div>
     </section>
 
-    <section id="projects">
-        <h2>Projects</h2>
+    <section id="projects" class="section">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">SELECTED WORK</p>
+                <h2>Projects</h2>
+            </div>
+            <a href="https://github.com/quantum-yeti" class="text-link">View GitHub →</a>
+        </div>
 
-        <div class="projects">
+        <div class="project-grid">
 
-            <article class="card">
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-category">Desktop Application</span>
+                    <span class="project-icon">↗</span>
+                </div>
                 <h3>ScratchBoard</h3>
-                <p class="tech">Python · PySide6 · SQLite</p>
-                <p>Desktop application for ISP support operations, modem log analysis, and workflow automation. Adopted by 10+ teams.</p>
-                <a href="https://github.com/quantum-yeti/ScratchBoard">Source Code</a>
+                <p>
+                    A desktop toolkit for technical support workflows,
+                    modem diagnostics, data management, and automation.
+                </p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>PySide6</span>
+                    <span>SQLite</span>
+                </div>
+                <a href="https://github.com/quantum-yeti" class="project-link">View Project →</a>
             </article>
 
-            <article class="card">
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-category">Android Application</span>
+                    <span class="project-icon">↗</span>
+                </div>
                 <h3>BarLineX</h3>
-                <p class="tech">Java · Android · Room</p>
-                <p>Android application for generating, scanning, decoding, and managing barcode and QR code data.</p>
-                <a href="https://github.com/quantum-yeti/barlinex">Source Code</a> |
-                <a href="https://play.google.com/store/apps/dev?id=8208308725281252914">Google Play</a>
+                <p>
+                    A barcode and QR code application for creating,
+                    scanning, decoding, and managing codes.
+                </p>
+                <div class="tags">
+                    <span>Java</span>
+                    <span>Android</span>
+                    <span>Room</span>
+                </div>
+                <a href="https://github.com/quantum-yeti/barlinex" class="project-link">View Project →</a>
             </article>
 
-            <article class="card">
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-category">Android Application</span>
+                    <span class="project-icon">↗</span>
+                </div>
                 <h3>WiFi Muscles</h3>
-                <p class="tech">Kotlin · Android</p>
-                <p>Wireless connection monitoring application featuring signal strength measurements and connection information.</p>
+                <p>
+                    A wireless network monitoring application
+                    providing connection and signal insights.
+                </p>
+                <div class="tags">
+                    <span>Kotlin</span>
+                    <span>Android</span>
+                    <span>Jetpack Compose</span>
+                </div>
+                <a href="https://github.com/quantum-yeti" class="project-link">View Project →</a>
             </article>
 
-            <article class="card">
-                <h3>Prophecy</h3>
-                <p class="tech">Java · SQLite</p>
-                <p>Financial forecasting application developed as a master's thesis project using regression analysis.</p>
-            </article>
-
-            <article class="card">
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-category">Data Analytics</span>
+                    <span class="project-icon">↗</span>
+                </div>
                 <h3>Market Basket Analysis</h3>
-                <p class="tech">Python · Pandas · Power BI</p>
-                <p>Data analytics project examining purchasing patterns and product associations.</p>
+                <p>
+                    An analytics project exploring purchasing patterns
+                    and product relationships through data analysis.
+                </p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>Power BI</span>
+                </div>
+                <a href="https://github.com/quantum-yeti" class="project-link">View Project →</a>
             </article>
 
         </div>
     </section>
 
-    <section id="about">
-        <h2>About</h2>
+    <section id="about" class="about section">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>Engineering, problem-solving, and continuous learning.</h2>
         <p>
-            M.S. in Software Engineering from Penn State University.
-            Interested in software architecture, application development,
-            data engineering, automation, and systems design.
+            I hold a Master of Software Engineering from Penn State
+            and bring experience across software development, technical
+            support, automation, and data analysis.
         </p>
-
-        <p><strong>Languages:</strong> Java, Python, Rust, SQL</p>
-        <p><strong>Technologies:</strong> Spring Boot, Android, PySide6, SQLite, Git, Docker</p>
     </section>
-
 </main>
 
 <footer>
-    <hr>
-    <p>Quantum Yeti &copy; 2026</p>
+    <p>© 2026 Quantum Yeti</p>
+    <a href="https://github.com/quantum-yeti">GitHub</a>
+    <a href="https://linkedin.com/in/jnkeenan1">LinkedIn</a>
 </footer>
 
 </body>
