@@ -4,219 +4,416 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Quantum Yeti | Software Engineer</title>
-    <meta name="description" content="Software Engineer with an M.S. from Penn State. Portfolio of desktop, mobile, backend, and data engineering projects.">
+    <meta name="description" content="Software Engineer with an M.S. from Penn State. Experience in application development, automation, backend systems, and data analytics.">
 
-    <link rel="stylesheet" href="styles.css">
+    <meta name="author" content="Quantum Yeti">
+
+    <title>Quantum Yeti | Software Engineer</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header class="site-header">
         <div class="container header-content">
-            <a href="#" class="logo">Quantum Yeti</a>
+
+            <a href="#" class="logo">Quantum Yeti<span>.</span></a>
 
             <nav class="navigation">
                 <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
                 <a href="#about">About</a>
-                <a href="https://github.com/quantum-yeti" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://github.com/quantum-yeti" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </nav>
+
         </div>
     </header>
 
     <main>
-        <section class="hero">
-            <div class="container hero-content">
-                <p class="eyebrow">SOFTWARE ENGINEER</p>
 
-                <h1>Software development across applications, systems, and data.</h1>
+        <section class="hero container">
 
-                <p class="hero-description">
-                    Software Engineer with an M.S. in Software Engineering from Penn State University.
-                    Experience spanning desktop and mobile applications, backend development,
-                    data pipelines, and automation.
-                </p>
+            <p class="eyebrow">SOFTWARE ENGINEER</p>
 
-                <div class="hero-links">
-                    <a href="#projects" class="button button-primary">View Projects</a>
-                    <a href="https://github.com/quantum-yeti"
-                       class="button button-secondary"
-                       target="_blank"
-                       rel="noopener noreferrer">GitHub Profile</a>
+            <h1>Software engineering across <span>applications, systems, and data.</span></h1>
+
+            <p class="hero-description">
+                Software Engineer with an M.S. in Software Engineering from
+                Penn State University. Experience developing production
+                applications, internal tools, and data-driven software across
+                desktop, mobile, and backend platforms.
+            </p>
+
+            <div class="hero-actions">
+                <a class="button button-primary" href="#projects">Explore Projects</a>
+                <a class="button button-secondary" href="https://linkedin.com/in/jnkeenan1" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+
+            <div class="hero-details">
+                <span>Penn State University</span>
+                <span>M.S. Software Engineering · 2024</span>
+            </div>
+
+        </section>
+
+        <section class="highlights">
+            <div class="container highlight-grid">
+
+                <div class="highlight">
+                    <span class="highlight-number">10+</span>
+                    <span class="highlight-label">Teams using internal tooling</span>
                 </div>
+
+                <div class="highlight">
+                    <span class="highlight-number">20%</span>
+                    <span class="highlight-label">Productivity improvement</span>
+                </div>
+
+                <div class="highlight">
+                    <span class="highlight-number">Multiple</span>
+                    <span class="highlight-label">Published applications</span>
+                </div>
+
             </div>
         </section>
 
-        <section id="projects" class="section">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow">PORTFOLIO</p>
-                    <h2>Selected Projects</h2>
-                    <p>Applications, systems, and data engineering.</p>
+        <section id="projects" class="section container">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">SELECTED WORK</p>
+                    <h2>Projects</h2>
                 </div>
 
-                <div class="project-grid">
-
-                    <article class="project-card">
-                        <div class="project-top">
-                            <span class="project-category">Desktop Application</span>
-                            <h3>ScratchBoard</h3>
-                            <p>
-                                Desktop utility for ISP support operations, combining modem log analysis,
-                                MAC address lookups, password generation, and workflow tools.
-                                Adopted by 10+ teams at a Fortune 500 ISP.
-                            </p>
-                        </div>
-                        <div class="project-bottom">
-                            <span class="tech-stack">Python · PySide6 · SQLite</span>
-                            <a href="https://github.com/quantum-yeti/ScratchBoard"
-                               target="_blank" rel="noopener noreferrer">View Project ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-top">
-                            <span class="project-category">Android Application</span>
-                            <h3>BarLineX</h3>
-                            <p>
-                                Barcode and QR code application supporting generation,
-                                scanning, decoding, saved codes, and image and document export.
-                            </p>
-                        </div>
-                        <div class="project-bottom">
-                            <span class="tech-stack">Java · Android SDK · Room</span>
-                            <a href="https://github.com/quantum-yeti/barlinex"
-                               target="_blank" rel="noopener noreferrer">View Project ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-top">
-                            <span class="project-category">Android Application</span>
-                            <h3>WiFi Muscles</h3>
-                            <p>
-                                Wireless network monitoring application displaying
-                                connection details, signal strength, and historical signal data.
-                            </p>
-                        </div>
-                        <div class="project-bottom">
-                            <span class="tech-stack">Kotlin · Jetpack Compose · Android</span>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-top">
-                            <span class="project-category">Backend Development</span>
-                            <h3>LotteryAPI</h3>
-                            <p>
-                                REST API developed with Spring Boot, implementing
-                                endpoint design, structured data handling, and persistence.
-                            </p>
-                        </div>
-                        <div class="project-bottom">
-                            <span class="tech-stack">Java · Spring Boot · H2</span>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-top">
-                            <span class="project-category">Data Analytics</span>
-                            <h3>Market Basket Analysis</h3>
-                            <p>
-                                Analytical project using transaction data to identify
-                                product associations and purchasing patterns.
-                            </p>
-                        </div>
-                        <div class="project-bottom">
-                            <span class="tech-stack">Python · Pandas · Power BI</span>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-top">
-                            <span class="project-category">Financial Analytics</span>
-                            <h3>Prophecy</h3>
-                            <p>
-                                Financial forecasting application developed as a master's
-                                thesis project, using regression analysis to evaluate trends
-                                and generate forecasts.
-                            </p>
-                        </div>
-                        <div class="project-bottom">
-                            <span class="tech-stack">Java · SQLite · Regression Analysis</span>
-                        </div>
-                    </article>
-
-                </div>
+                <a class="text-link" href="https://github.com/quantum-yeti" target="_blank" rel="noopener noreferrer">
+                    GitHub Profile ↗
+                </a>
             </div>
-        </section>
 
-        <section id="about" class="section about-section">
-            <div class="container about-content">
-                <div class="section-heading">
-                    <p class="eyebrow">ABOUT</p>
-                    <h2>Software Engineer</h2>
-                </div>
+            <div class="project-grid">
 
-                <div class="about-details">
-                    <p>
-                        I hold an M.S. in Software Engineering from Penn State University.
-                        My experience includes application development, software design,
-                        automation, and data analysis across multiple platforms.
-                    </p>
+                <article class="project-card project-featured">
 
-                    <p>
-                        My interests include software architecture, systems engineering,
-                        performance optimization, open-source development, and AI/LLM integration.
-                    </p>
-
-                    <div class="skills">
-                        <span>Java</span>
-                        <span>Python</span>
-                        <span>Rust</span>
-                        <span>SQL</span>
-                        <span>Android</span>
-                        <span>Spring Boot</span>
-                        <span>PySide6</span>
-                        <span>Data Engineering</span>
-                        <span>Git</span>
-                        <span>Docker</span>
-                        <span>AI/LLM Integration</span>
+                    <div class="project-top">
+                        <span class="project-type">Desktop Application</span>
+                        <span class="project-status">Production</span>
                     </div>
 
-                    <p class="education">
-                        M.S. Software Engineering · Penn State University · 2024
+                    <h3>ScratchBoard</h3>
+
+                    <p>
+                        Python desktop application developed for ISP support
+                        operations. Combines modem log analysis, MAC address
+                        lookups, password generation, and workflow utilities
+                        into a unified application.
                     </p>
-                </div>
+
+                    <p class="project-impact">
+                        Adopted by 10+ teams at a Fortune 500 ISP, contributing
+                        to a 20% improvement in productivity.
+                    </p>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>PySide6</span>
+                        <span>SQLite</span>
+                        <span>Automation</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/quantum-yeti/ScratchBoard" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+                        <a href="https://apps.microsoft.com/search/publisher?name=QuantumYeti&hl=en-US&gl=US" target="_blank" rel="noopener noreferrer">Microsoft Store ↗</a>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-type">Android Application</span>
+                        <span class="project-status">Published</span>
+                    </div>
+
+                    <h3>BarLineX</h3>
+
+                    <p>
+                        Android application for generating, scanning,
+                        decoding, and managing barcode and QR code data.
+                        Includes persistent storage and image, CSV,
+                        and PDF export functionality.
+                    </p>
+
+                    <div class="tags">
+                        <span>Java</span>
+                        <span>Android SDK</span>
+                        <span>Room</span>
+                        <span>ZXing</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/quantum-yeti/barlinex" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+                        <a href="https://play.google.com/store/apps/dev?id=8208308725281252914" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-type">Android Application</span>
+                        <span class="project-status">In Development</span>
+                    </div>
+
+                    <h3>WiFi Muscles</h3>
+
+                    <p>
+                        Wireless connection monitoring application providing
+                        signal strength measurements, connection details,
+                        and historical signal visualization through a
+                        modern Android interface.
+                    </p>
+
+                    <div class="tags">
+                        <span>Kotlin</span>
+                        <span>Jetpack Compose</span>
+                        <span>Android</span>
+                        <span>Networking</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/quantum-yeti" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-type">Backend Application</span>
+                    </div>
+
+                    <h3>LotteryAPI</h3>
+
+                    <p>
+                        Java REST API project demonstrating backend application
+                        structure, HTTP endpoints, service-layer logic,
+                        and database integration.
+                    </p>
+
+                    <div class="tags">
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>REST API</span>
+                        <span>H2</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/quantum-yeti" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-type">Data Analytics</span>
+                    </div>
+
+                    <h3>Market Basket Analysis</h3>
+
+                    <p>
+                        Data analytics project examining transactional
+                        purchasing patterns, product relationships,
+                        and associations to identify meaningful
+                        insights from retail data.
+                    </p>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>Data Mining</span>
+                        <span>Power BI</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/quantum-yeti" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-type">Financial Software</span>
+                        <span class="project-status">Thesis Project</span>
+                    </div>
+
+                    <h3>Prophecy</h3>
+
+                    <p>
+                        Financial forecasting application developed as a
+                        master's thesis project. Uses regression analysis
+                        and financial data to evaluate trends and
+                        generate forecasts.
+                    </p>
+
+                    <div class="tags">
+                        <span>Java</span>
+                        <span>SQLite</span>
+                        <span>Regression Analysis</span>
+                        <span>Data Processing</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/quantum-yeti" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+                    </div>
+
+                </article>
+
             </div>
+
         </section>
 
-        <section class="contact-section">
-            <div class="container contact-content">
-                <p class="eyebrow">CONTACT</p>
-                <h2>GitHub &amp; Projects</h2>
-                <p>
-                    Source code, project documentation, and development work.
-                </p>
-                <a href="https://github.com/quantum-yeti"
-                   class="button button-primary"
-                   target="_blank"
-                   rel="noopener noreferrer">View GitHub</a>
+        <section id="experience" class="section section-alt">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">PROFESSIONAL BACKGROUND</p>
+                        <h2>Experience</h2>
+                    </div>
+                </div>
+
+                <div class="experience-list">
+
+                    <article class="experience-item">
+
+                        <div class="experience-meta">
+                            <span>2023 — 2026</span>
+                            <span>Technical Support Engineering</span>
+                        </div>
+
+                        <div class="experience-content">
+                            <h3>Technical Support Engineer</h3>
+                            <p class="experience-company">Charter Communications / Spectrum</p>
+
+                            <p>
+                                Developed internal Python tools and automation
+                                for support operations, data processing,
+                                reporting, and troubleshooting workflows.
+                                Built solutions adopted by multiple regional
+                                teams and improved operational efficiency.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="experience-item">
+
+                        <div class="experience-meta">
+                            <span>2022 — 2023</span>
+                            <span>Web Development</span>
+                        </div>
+
+                        <div class="experience-content">
+                            <h3>Full-Stack Web Developer Intern</h3>
+                            <p class="experience-company">Hellertown Historical Society</p>
+
+                            <p>
+                                Contributed to web development work supporting
+                                the organization's digital presence and
+                                information accessibility.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
             </div>
+
         </section>
+
+        <section id="about" class="section container">
+
+            <div class="about-grid">
+
+                <div>
+                    <p class="eyebrow">BACKGROUND</p>
+                    <h2>About</h2>
+                </div>
+
+                <div class="about-content">
+
+                    <p>
+                        I hold a Master of Science in Software Engineering
+                        from Penn State University. My experience includes
+                        production tooling, desktop and mobile applications,
+                        backend development, and data analytics.
+                    </p>
+
+                    <p>
+                        My engineering interests include software architecture,
+                        application design, systems integration, automation,
+                        data engineering, and AI/LLM integration.
+                    </p>
+
+                    <h3>Technical Background</h3>
+
+                    <div class="skill-list">
+
+                        <div class="skill-row">
+                            <strong>Languages</strong>
+                            <span>Java, Python, Rust, SQL</span>
+                        </div>
+
+                        <div class="skill-row">
+                            <strong>Frameworks</strong>
+                            <span>Spring Boot, Android SDK, Jetpack Compose, PySide6, PyQt6</span>
+                        </div>
+
+                        <div class="skill-row">
+                            <strong>Data</strong>
+                            <span>SQLite, H2, Pandas, NumPy, Scikit-Learn, Power BI</span>
+                        </div>
+
+                        <div class="skill-row">
+                            <strong>Engineering</strong>
+                            <span>Object-Oriented Design, REST APIs, Automated Testing, CI/CD, Git, Docker</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
 
     <footer class="site-footer">
+
         <div class="container footer-content">
-            <span>© 2026 Quantum Yeti</span>
+
+            <div>
+                <a href="#" class="logo">Quantum Yeti<span>.</span></a>
+                <p>Software Engineer · Penn State University</p>
+            </div>
 
             <div class="footer-links">
                 <a href="https://github.com/quantum-yeti" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="https://play.google.com/store/apps/dev?id=8208308725281252914"
-                   target="_blank" rel="noopener noreferrer">Google Play</a>
-                <a href="https://apps.microsoft.com/search/publisher?name=QuantumYeti&hl=en-US&gl=US"
-                   target="_blank" rel="noopener noreferrer">Microsoft Store</a>
+                <a href="https://linkedin.com/in/jnkeenan1" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://play.google.com/store/apps/dev?id=8208308725281252914" target="_blank" rel="noopener noreferrer">Google Play</a>
+                <a href="https://apps.microsoft.com/search/publisher?name=QuantumYeti&hl=en-US&gl=US" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
             </div>
+
+            <p class="copyright">© 2026 Quantum Yeti</p>
+
         </div>
+
     </footer>
 
 </body>
